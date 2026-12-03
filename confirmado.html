@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Correo confirmado - InPrint</title>
+<style>
+  :root{
+    --rosa:#EE1A80;
+    --morado:#7B2FF7;
+    --fondo:#FFF5FA;
+    --texto:#171923;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(160deg, var(--fondo), #fff);
+    font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color:var(--texto);
+    padding:24px;
+  }
+  .card{
+    max-width:420px;
+    width:100%;
+    background:#fff;
+    border-radius:24px;
+    padding:40px 32px;
+    text-align:center;
+    box-shadow:0 20px 60px rgba(123,47,247,0.12);
+  }
+  .icono{
+    width:84px;
+    height:84px;
+    margin:0 auto 20px;
+    border-radius:50%;
+    background:linear-gradient(135deg, var(--rosa), var(--morado));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .icono svg{ width:42px; height:42px; }
+  h1{
+    font-size:22px;
+    margin:0 0 10px;
+  }
+  p{
+    font-size:15px;
+    line-height:1.5;
+    color:#4a4a55;
+    margin:0 0 6px;
+  }
+  .marca{
+    margin-top:28px;
+    font-size:13px;
+    color:#9a9aa5;
+    letter-spacing:0.5px;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="icono">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M5 13l4 4L19 7" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <h1>¡Tu correo quedó confirmado!</h1>
+    <p>Ya puedes cerrar esta ventana y volver a la app InPrint para iniciar sesión.</p>
+    <div class="marca">InPrint · Tu idea, en tus manos</div>
+  </div>
+</body>
+</html>
