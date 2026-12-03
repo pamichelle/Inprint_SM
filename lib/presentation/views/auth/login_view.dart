@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
@@ -130,10 +129,10 @@ Image.asset(
 
                       const SizedBox(height: 15),
 
-                      const Text(
+                      Text(
                         'InPrint',
                         textAlign: TextAlign.center,
-                        style: TextStyle(
+                        style: AppTheme.fuente(
                           fontSize: 34,
                           fontWeight: FontWeight.bold,
                           color: AppTheme.rosa,
