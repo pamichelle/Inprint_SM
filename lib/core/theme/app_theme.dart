@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class AppTheme {
   static const Color rosa = Color(0xFFEE1A80);
@@ -9,21 +10,48 @@ class AppTheme {
   static const Color fondo = Color(0xFFFFF6F0);
   static const Color texto = Color(0xFF171923);
 
+  /// Letra Poppins usada en toda la app. Para el nombre "InPrint" se usa
+  /// con más peso (bold).
+  static TextStyle fuente({
+    double? fontSize,
+    FontWeight? fontWeight,
+    Color? color,
+    double? letterSpacing,
+  }) {
+    return GoogleFonts.poppins(
+      fontSize: fontSize,
+      fontWeight: fontWeight,
+      color: color,
+      letterSpacing: letterSpacing,
+    );
+  }
+
   static ThemeData get lightTheme {
+    final textTheme = GoogleFonts.poppinsTextTheme();
+
     return ThemeData(
       useMaterial3: true,
       scaffoldBackgroundColor: fondo,
+      textTheme: textTheme.apply(
+        bodyColor: texto,
+        displayColor: texto,
+      ),
       colorScheme: ColorScheme.fromSeed(
         seedColor: rosa,
         primary: rosa,
         secondary: morado,
         surface: Colors.white,
       ),
-      appBarTheme: const AppBarTheme(
+      appBarTheme: AppBarTheme(
         backgroundColor: fondo,
         foregroundColor: texto,
         elevation: 0,
         centerTitle: false,
+        titleTextStyle: GoogleFonts.poppins(
+          color: texto,
+          fontSize: 20,
+          fontWeight: FontWeight.w700,
+        ),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
@@ -54,7 +82,7 @@ class AppTheme {
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),
           ),
-          textStyle: const TextStyle(
+          textStyle: GoogleFonts.poppins(
             fontSize: 16,
             fontWeight: FontWeight.w600,
           ),
