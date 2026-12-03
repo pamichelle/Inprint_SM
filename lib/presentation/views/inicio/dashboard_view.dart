@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 import '../../../core/theme/app_theme.dart';
@@ -209,9 +208,9 @@ class DashboardView extends StatelessWidget {
 
         return Scaffold(
           appBar: AppBar(
-            title: const Text(
+            title: Text(
               'InPrint',
-              style: TextStyle(
+              style: AppTheme.fuente(
                 fontWeight: FontWeight.bold,
                 fontSize: 23,
               ),
