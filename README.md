@@ -80,3 +80,8 @@ El archivo queda en `build/app/outputs/flutter-apk/app-release.apk`.
 ## Autoras
 
 Paola Michelle González Arredondo y Sofía Martínez Aguilar — Universidad Tecnológica del Norte de Guanajuato (UTNG).
+
+## Carta de Agradecimiento firmada
+
+![parte 1](assets/images/01.jpeg)
+![parte 2](assets/images/02.jpeg)
